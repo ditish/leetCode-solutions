@@ -20,3 +20,9 @@ if(height[left]<height[right]){
     }
     return maxwater
 };
+## Complexity Analysis
+
+| Complexity | Value | Reason |
+|---|---|---|
+| Time Complexity | O(n) | Each pointer moves at most n times. |
+| Space Complexity | O(1) | Only a few variables are used; no extra data structures are needed. |
