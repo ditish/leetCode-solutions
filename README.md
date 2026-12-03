@@ -31,4 +31,16 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 |  |
 | ------- |
 | [0136-single-number](https://github.com/ditish/leetCode-solutions/tree/master/0136-single-number) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/ditish/leetCode-solutions/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/ditish/leetCode-solutions/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/ditish/leetCode-solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
