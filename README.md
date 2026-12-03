@@ -43,4 +43,8 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ditish/leetCode-solutions/tree/master/0020-valid-parentheses) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/ditish/leetCode-solutions/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
