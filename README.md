@@ -8,6 +8,7 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 | ------- |
 | [0001-two-sum](https://github.com/ditish/leetCode-solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/ditish/leetCode-solutions/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/ditish/leetCode-solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ditish/leetCode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ditish/leetCode-solutions/tree/master/0027-remove-element) |
 | [0136-single-number](https://github.com/ditish/leetCode-solutions/tree/master/0136-single-number) |
@@ -34,6 +35,7 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/ditish/leetCode-solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/ditish/leetCode-solutions/tree/master/0020-valid-parentheses) |
 ## Stack
 |  |
@@ -47,4 +49,8 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/ditish/leetCode-solutions/tree/master/0009-palindrome-number) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/ditish/leetCode-solutions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
