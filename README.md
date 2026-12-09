@@ -12,11 +12,13 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ditish/leetCode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ditish/leetCode-solutions/tree/master/0027-remove-element) |
 | [0136-single-number](https://github.com/ditish/leetCode-solutions/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/ditish/leetCode-solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/ditish/leetCode-solutions/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ditish/leetCode-solutions/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/ditish/leetCode-solutions/tree/master/0217-contains-duplicate) |
 ## Two Pointers
 |  |
 | ------- |
@@ -53,4 +55,8 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ditish/leetCode-solutions/tree/master/0014-longest-common-prefix) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/ditish/leetCode-solutions/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
