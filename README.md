@@ -13,12 +13,14 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 | [0027-remove-element](https://github.com/ditish/leetCode-solutions/tree/master/0027-remove-element) |
 | [0136-single-number](https://github.com/ditish/leetCode-solutions/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/ditish/leetCode-solutions/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/ditish/leetCode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/ditish/leetCode-solutions/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ditish/leetCode-solutions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/ditish/leetCode-solutions/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/ditish/leetCode-solutions/tree/master/0219-contains-duplicate-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -59,4 +61,8 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/ditish/leetCode-solutions/tree/master/0217-contains-duplicate) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/ditish/leetCode-solutions/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
