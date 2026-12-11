@@ -11,6 +11,7 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 | [0014-longest-common-prefix](https://github.com/ditish/leetCode-solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ditish/leetCode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ditish/leetCode-solutions/tree/master/0027-remove-element) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/ditish/leetCode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/ditish/leetCode-solutions/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/ditish/leetCode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ditish/leetCode-solutions/tree/master/0219-contains-duplicate-ii) |
@@ -65,4 +66,8 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/ditish/leetCode-solutions/tree/master/0219-contains-duplicate-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/ditish/leetCode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
