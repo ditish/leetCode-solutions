@@ -16,6 +16,7 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 | [0136-single-number](https://github.com/ditish/leetCode-solutions/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/ditish/leetCode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ditish/leetCode-solutions/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/ditish/leetCode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ditish/leetCode-solutions/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
@@ -23,6 +24,7 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 | [0001-two-sum](https://github.com/ditish/leetCode-solutions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/ditish/leetCode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ditish/leetCode-solutions/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/ditish/leetCode-solutions/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -38,6 +40,7 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 |  |
 | ------- |
 | [0136-single-number](https://github.com/ditish/leetCode-solutions/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/ditish/leetCode-solutions/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -55,6 +58,7 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/ditish/leetCode-solutions/tree/master/0009-palindrome-number) |
+| [0268-missing-number](https://github.com/ditish/leetCode-solutions/tree/master/0268-missing-number) |
 ## Trie
 |  |
 | ------- |
@@ -63,6 +67,7 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/ditish/leetCode-solutions/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/ditish/leetCode-solutions/tree/master/0268-missing-number) |
 ## Sliding Window
 |  |
 | ------- |
@@ -76,4 +81,8 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/ditish/leetCode-solutions/tree/master/0053-maximum-subarray) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/ditish/leetCode-solutions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
