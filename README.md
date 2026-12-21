@@ -14,6 +14,7 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 | [0053-maximum-subarray](https://github.com/ditish/leetCode-solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ditish/leetCode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/ditish/leetCode-solutions/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/ditish/leetCode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0217-contains-duplicate](https://github.com/ditish/leetCode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ditish/leetCode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/ditish/leetCode-solutions/tree/master/0238-product-of-array-except-self) |
@@ -81,6 +82,7 @@ My daily LeetCode journey – DSA problem solving and optimized JavaScript solut
 | ------- |
 | [0053-maximum-subarray](https://github.com/ditish/leetCode-solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ditish/leetCode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/ditish/leetCode-solutions/tree/master/0152-maximum-product-subarray) |
 ## Divide and Conquer
 |  |
 | ------- |
